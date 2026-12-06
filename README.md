@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Pramodraj</h1>
+<h1 align="center">Hi 👋, I'm Pramod</h1>
 
 <h2 align="center">
   Java Developer | Python Developer | AI/ML Enthusiast | Cyber Security Student
